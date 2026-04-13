@@ -2,3 +2,4 @@ Situación de aprendizaje para la materia de Lengua Extranjera Inglés de 1º de
 
 Curso: 1º Bachillerato (17 -18 años)
 Asignatura: 1º Bachillerato (Ciencias)
+<img width="540" height="810" alt="image" src="https://github.com/user-attachments/assets/61ed700d-e232-4582-a692-d32589eda394" />
