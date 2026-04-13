@@ -4,5 +4,5 @@ Curso: 1º Bachillerato (17 -18 años)
 Contexto educativo: presencial
 Tipo de recurso: basado en projectos (scaffolding)
 Autora: Belén María Molina Muñoz-Torrero
-<img width="1322" height="742" alt="image" src="https://github.com/user-attachments/assets/43f43241-71cd-46e0-a0db-feb8cd4402ff" />
+
 
