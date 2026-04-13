@@ -10,7 +10,7 @@ Sesión 4: Exploración (aprenderemos a usar  la app Spreaker para la creación 
 
 Sesión 5: Estructuración (haremos tareas necesarias para entender nuestro producto final)
 
-Sesión 6: Estructuración (haremos más tareas necesarias para realizar el producto inal)
+Sesión 6: Estructuración (haremos más tareas necesarias para realizar el producto final)
 
 Sesión 7: Aplicación (grabaremos el podcast)
 
