@@ -1,0 +1,1 @@
+Sesión 3: Exploración (haremos una comprensión oral donde aparece el vocabulario y la gramática)
