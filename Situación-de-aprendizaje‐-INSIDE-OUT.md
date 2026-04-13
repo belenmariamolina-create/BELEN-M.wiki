@@ -1,0 +1,4 @@
+Situación de aprendizaje para la materia de Lengua Extranjera Inglés de 1º de Bachillerato, según currículo de la LOMLOE. Producto final: creación de un podcast donde se traten los principales problemas que pueden darse en este curso somo estrés y ansiedad, y diferentes tips.
+
+Curso: 1º Bachillerato (17 -18 años)
+Asignatura: 1º Bachillerato (Ciencias)
