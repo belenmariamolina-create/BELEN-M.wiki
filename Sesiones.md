@@ -17,3 +17,6 @@ Sesión 7: Aplicación (grabaremos el podcast)
 Sesión 8 : Aplicación (editaremos el podcast con la aplicación)
 
 Sesión 9: Evaluación (veremos los podcasts en clases y autoevaluaremos nuestro proceso de aprendizaje.
+
+
+<img width="1322" height="742" alt="image" src="https://github.com/user-attachments/assets/8cfd1d9a-349a-490b-bab0-8e35de8335b2" />
