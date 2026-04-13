@@ -1,6 +1,6 @@
 En la sesión 1 vamos a explicar al alumnado qué vamos a hacer en esta SdA
 
-We are beginning a summary the main goals of the unit and how we expect our students to achieve these goals.
+We are beginning with a summary including the main goals of the learning situation and how we expect our students to achieve these goals.
 
 Firstly, we are showing an infographic to remind them how to use the internet in a responsible way.
 
